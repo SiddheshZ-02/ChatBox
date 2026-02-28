@@ -68,6 +68,7 @@ const NotificationHandler = () => {
       }
     });
 
+    
     // ── Foreground FCM (optional) ────────────────────────────────────────
     const unsubFCM = notificationService.onForegroundMessage((msg) => {
       Toast.show({

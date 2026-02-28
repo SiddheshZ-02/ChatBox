@@ -17,6 +17,7 @@ interface ToastConfig {
   position?: 'top' | 'bottom';
 }
 
+
 /**
  * Predefined toast messages for common actions
  */
